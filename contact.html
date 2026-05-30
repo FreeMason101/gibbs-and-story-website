@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Gibbs & Story Realty Group. Military real estate experts serving Fort Lee, Prince George, and surrounding Virginia communities." />
+  <title>Contact Us | Gibbs &amp; Story Realty Group</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="index.html" class="navbar-brand">
+      <span class="brand-name">Gibbs &amp; Story Realty Group</span>
+      <span class="brand-sub">eXp Realty · Fort Lee Military Specialists</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="listings.html">Search Homes</a>
+      <a href="buyers.html">Buyers</a>
+      <a href="sellers.html">Sellers</a>
+      <a href="resources.html">Military Resources</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="nav-cta active">Contact Us</a>
+    </nav>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow" style="color:var(--gold);">We Respond Within 2 Hours</span>
+    <h1>Get In Touch</h1>
+    <p>Whether you're buying, selling, or just exploring your options — we're ready to help. No pressure, just expert answers.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="split">
+
+      <!-- ── CONTACT FORM ── -->
+      <div>
+        <h2 style="margin-bottom:1.75rem;">Send Us a Message</h2>
+        <form
+          id="contactForm"
+          data-endpoint="YOUR_GOOGLE_APPS_SCRIPT_URL"
+          novalidate
+        >
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name *</label>
+              <input type="text" id="firstName" name="firstName" required placeholder="John" />
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name *</label>
+              <input type="text" id="lastName" name="lastName" required placeholder="Smith" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" required placeholder="john@email.com" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="(804) 555-1234" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="interest">I Am A…</label>
+              <select id="interest" name="interest">
+                <option value="">Select One</option>
+                <option>Military Buyer</option>
+                <option>Military Seller</option>
+                <option>Both (Buying &amp; Selling)</option>
+                <option>Veteran / Retired Military</option>
+                <option>Civilian Buyer</option>
+                <option>Civilian Seller</option>
+                <option>Just Researching</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="branch">Military Branch</label>
+              <select id="branch" name="branch">
+                <option value="">Select (Optional)</option>
+                <option>Army</option>
+                <option>Navy</option>
+                <option>Air Force</option>
+                <option>Marines</option>
+                <option>Coast Guard</option>
+                <option>Space Force</option>
+                <option>National Guard / Reserve</option>
+                <option>Veteran</option>
+                <option>Civilian</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="timeline">Timeline</label>
+              <select id="timeline" name="timeline">
+                <option value="">When do you need to move?</option>
+                <option>ASAP / Under 30 Days</option>
+                <option>30–60 Days</option>
+                <option>60–90 Days</option>
+                <option>90–180 Days</option>
+                <option>6–12 Months</option>
+                <option>Just Exploring</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="priceRange">Budget / Price Range</label>
+              <select id="priceRange" name="priceRange">
+                <option value="">Select Range</option>
+                <option>Under $200,000</option>
+                <option>$200,000 – $275,000</option>
+                <option>$275,000 – $350,000</option>
+                <option>$350,000 – $450,000</option>
+                <option>$450,000 – $600,000</option>
+                <option>$600,000+</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Message / Questions</label>
+            <textarea id="message" name="message" placeholder="Tell us about your situation — orders received, home you're selling, what you're looking for, questions about VA loans, etc. The more you share, the better we can help."></textarea>
+          </div>
+          <div class="form-group">
+            <label style="display:flex; align-items:flex-start; gap:0.6rem; cursor:pointer; font-weight:400; font-size:0.88rem;">
+              <input type="checkbox" name="vaLoan" value="yes" style="width:auto; margin-top:0.2rem;" />
+              I'm interested in using a VA loan
+            </label>
+          </div>
+          <button type="submit" class="btn btn-navy btn-lg" style="width:100%;">Send Message →</button>
+          <p class="form-notice" style="text-align:center;">We respond within 2 business hours during the week, same day on weekends.</p>
+          <div id="formSuccess" class="form-success">
+            ✅ <strong>Message sent!</strong> We'll be in touch within 2 hours. If it's urgent, call us at <a href="tel:8044547500">804-454-7500</a>.
+          </div>
+          <div id="formError" class="form-error">
+            ⚠️ There was an issue sending your message. Please call us directly at <a href="tel:8044547500">804-454-7500</a> or try again.
+          </div>
+        </form>
+      </div>
+
+      <!-- ── CONTACT INFO ── -->
+      <div>
+        <div class="card contact-info-card" style="margin-bottom:1.5rem;">
+          <h3 style="margin-bottom:1.5rem;">Contact Information</h3>
+          <div class="contact-info-item">
+            <span class="contact-info-icon">📞</span>
+            <div class="contact-info-text">
+              <h4>Phone</h4>
+              <a href="tel:8044547500" style="font-size:1.25rem; font-weight:700; color:var(--navy); font-family:var(--font-h);">804-454-7500</a>
+              <p style="font-size:0.82rem; margin-top:0.25rem;">Mon–Sat 8am–7pm · Sun 10am–5pm</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-info-icon">✉️</span>
+            <div class="contact-info-text">
+              <h4>Email</h4>
+              <p>[Email to be added by Troy]</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-info-icon">📍</span>
+            <div class="contact-info-text">
+              <h4>Service Area</h4>
+              <p>Prince George · Hopewell · Colonial Heights · Petersburg · Chesterfield · Dinwiddie · Henrico</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-info-icon">🌐</span>
+            <div class="contact-info-text">
+              <h4>Full Website</h4>
+              <a href="https://www.housesforsaleva.net" target="_blank" rel="noopener">www.housesforsaleva.net</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mil-callout">
+          <h3>🎖️ Military Families — We Prioritize You</h3>
+          <p style="margin-top:0.5rem;">Mention your rank and report date and we'll move your inquiry to the top of our queue. PCS timelines don't wait — neither do we.</p>
+          <div style="margin-top:1.25rem;">
+            <a href="tel:8044547500" class="btn btn-primary">Call Now — 804-454-7500</a>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:1.5rem; border-left:4px solid var(--gold);">
+          <h4 style="margin-bottom:0.75rem;">What Happens Next?</h4>
+          <ul class="check-list">
+            <li>We review your message within 2 hours</li>
+            <li>A local agent reaches out to discuss your situation</li>
+            <li>We send a custom home search or market valuation</li>
+            <li>No commitment required — just expert guidance</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── MAP ── -->
+<section>
+  <div class="map-container">
+    <iframe
+      src="https://maps.google.com/maps?q=Prince+George+County+Virginia&output=embed"
+      title="Service Area Map"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="fn">Gibbs &amp; Story Realty Group</span>
+      <span class="fs">eXp Realty, LLC · Fort Lee Military Specialists</span>
+      <p>Prince George's premier military real estate team.</p>
+      <div class="footer-contact"><a href="tel:8044547500">📞 804-454-7500</a><a href="contact.html">✉️ Send a Message</a></div>
+    </div>
+    <div><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="listings.html">Search Homes</a></li><li><a href="buyers.html">Buyers</a></li><li><a href="sellers.html">Sellers</a></li></ul></div>
+    <div><h4>Resources</h4><ul><li><a href="resources.html">Military Resources</a></li><li><a href="resources.html#va-loans">VA Loan Guide</a></li><li><a href="resources.html#bah">BAH Info</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li><li><a href="listings.html">Listings</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Gibbs &amp; Story Realty Group · eXp Realty, LLC. All Rights Reserved. Licensed in Virginia.</span>
+    <span class="equal-housing">⊕ Equal Housing Opportunity</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

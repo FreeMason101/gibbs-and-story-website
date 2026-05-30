@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Search Fort Lee area homes for sale. VA-loan eligible listings in Prince George, Hopewell, Colonial Heights, and surrounding communities." />
+  <title>Search Fort Lee Homes | Gibbs &amp; Story Realty Group</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .filter-bar { background: var(--off-white); border: 1px solid var(--light-gray); border-radius: var(--radius-lg); padding: 1.75rem 2rem; margin-bottom: 2rem; }
+    .filter-bar h3 { margin-bottom: 1rem; font-size: 1rem; }
+    .filter-grid { display: grid; grid-template-columns: repeat(5, 1fr) auto; gap: 0.75rem; align-items: end; }
+    @media(max-width:768px){ .filter-grid { grid-template-columns: 1fr 1fr; } }
+    @media(max-width:480px){ .filter-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="index.html" class="navbar-brand">
+      <span class="brand-name">Gibbs &amp; Story Realty Group</span>
+      <span class="brand-sub">eXp Realty · Fort Lee Military Specialists</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="listings.html" class="active">Search Homes</a>
+      <a href="buyers.html">Buyers</a>
+      <a href="sellers.html">Sellers</a>
+      <a href="resources.html">Military Resources</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="nav-cta">Contact Us</a>
+    </nav>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow" style="color:var(--gold);">Updated Daily from MLS</span>
+    <h1>Search Fort Lee Area Homes</h1>
+    <p>VA-loan eligible homes in Prince George, Hopewell, Colonial Heights, Chester, and surrounding communities.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <h3>🔍 Filter Your Search</h3>
+      <div class="filter-grid">
+        <div class="form-group" style="margin:0;">
+          <label>Area</label>
+          <select>
+            <option>All Areas</option>
+            <option>Prince George</option>
+            <option>Hopewell</option>
+            <option>Colonial Heights</option>
+            <option>Chester</option>
+            <option>Petersburg</option>
+            <option>Chesterfield</option>
+            <option>Dinwiddie</option>
+          </select>
+        </div>
+        <div class="form-group" style="margin:0;">
+          <label>Min Price</label>
+          <select>
+            <option>No Min</option>
+            <option>$150,000</option>
+            <option>$200,000</option>
+            <option>$250,000</option>
+            <option>$300,000</option>
+            <option>$400,000</option>
+          </select>
+        </div>
+        <div class="form-group" style="margin:0;">
+          <label>Max Price</label>
+          <select>
+            <option>No Max</option>
+            <option>$250,000</option>
+            <option>$300,000</option>
+            <option>$400,000</option>
+            <option>$500,000</option>
+            <option>$600,000+</option>
+          </select>
+        </div>
+        <div class="form-group" style="margin:0;">
+          <label>Beds</label>
+          <select>
+            <option>Any</option>
+            <option>2+</option>
+            <option>3+</option>
+            <option>4+</option>
+            <option>5+</option>
+          </select>
+        </div>
+        <div class="form-group" style="margin:0;">
+          <label>Type</label>
+          <select>
+            <option>All Types</option>
+            <option>Single Family</option>
+            <option>Townhome</option>
+            <option>Condo</option>
+            <option>New Construction</option>
+          </select>
+        </div>
+        <div>
+          <button class="btn btn-navy" style="width:100%; padding:0.85rem;">Search</button>
+        </div>
+      </div>
+      <div style="margin-top:1rem; display:flex; gap:1rem; flex-wrap:wrap;">
+        <label style="display:flex; align-items:center; gap:0.4rem; font-size:0.85rem; cursor:pointer;">
+          <input type="checkbox" checked /> VA Loan Eligible Only
+        </label>
+        <label style="display:flex; align-items:center; gap:0.4rem; font-size:0.85rem; cursor:pointer;">
+          <input type="checkbox" /> New Listings (Last 7 Days)
+        </label>
+        <label style="display:flex; align-items:center; gap:0.4rem; font-size:0.85rem; cursor:pointer;">
+          <input type="checkbox" /> Price Reduced
+        </label>
+      </div>
+    </div>
+
+    <!-- IDX Embed Area -->
+    <div class="idx-container" id="idx-feed" style="min-height:600px;">
+      <div class="idx-icon">🏘️</div>
+      <h3>Live MLS Listings</h3>
+      <p>
+        Your IDX feed from <strong>iHouseweb</strong> will display here. Once your embed code is configured,
+        this panel will show live, searchable Fort Lee area listings updated daily from MLS.
+      </p>
+      <div style="background:var(--light-gray); border-radius:var(--radius); padding:1.25rem; max-width:480px; text-align:left; margin-bottom:1.5rem;">
+        <p style="font-size:0.82rem; font-weight:700; color:var(--navy); margin-bottom:0.5rem;">🔧 Setup Instructions (for Troy):</p>
+        <ol style="font-size:0.82rem; color:var(--dark); padding-left:1.25rem; line-height:1.9;">
+          <li>Log in to your iHouseweb account</li>
+          <li>Go to <strong>Listings → IDX Widgets</strong></li>
+          <li>Copy your embed script / iframe code</li>
+          <li>Paste it inside the <code style="background:white; padding:0.1rem 0.3rem; border-radius:3px;">#idx-feed</code> div in <code style="background:white; padding:0.1rem 0.3rem; border-radius:3px;">listings.html</code></li>
+          <li>Remove the placeholder content</li>
+        </ol>
+      </div>
+      <a href="contact.html" class="btn btn-navy">📞 Ask About Available Homes</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── MAP ── -->
+<section>
+  <div class="map-container">
+    <iframe
+      src="https://maps.google.com/maps?q=Prince+George+County+Virginia&output=embed"
+      title="Fort Lee Area Map"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+  <div class="map-highlights-bar">
+    <div class="map-highlights">
+      <div class="map-highlight"><span>🏛️</span><span>Fort Lee — Minutes Away</span></div>
+      <div class="map-highlight"><span>🏫</span><span>Prince George Schools</span></div>
+      <div class="map-highlight"><span>🏥</span><span>Kenner Army Clinic</span></div>
+      <div class="map-highlight"><span>🛒</span><span>Shopping &amp; Dining Nearby</span></div>
+      <div class="map-highlight"><span>🚗</span><span>I-295 Access — Richmond 25 min</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA ── -->
+<section class="section section-navy">
+  <div class="container" style="text-align:center;">
+    <span class="eyebrow" style="color:var(--gold);">Can't Find What You're Looking For?</span>
+    <h2>Let Us Search for You</h2>
+    <p style="max-width:500px; margin:1rem auto 2rem;">Tell us your must-haves, your BAH, and your report date. We'll send you matching homes before they hit the public market.</p>
+    <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+      <a href="contact.html" class="btn btn-primary btn-lg">Set Up My Home Search</a>
+      <a href="tel:8044547500" class="btn btn-outline btn-lg">📞 804-454-7500</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="fn">Gibbs &amp; Story Realty Group</span>
+      <span class="fs">eXp Realty, LLC · Fort Lee Military Specialists</span>
+      <p>Prince George's premier military real estate team.</p>
+      <div class="footer-contact"><a href="tel:8044547500">📞 804-454-7500</a><a href="contact.html">✉️ Send a Message</a></div>
+    </div>
+    <div><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="listings.html">Search Homes</a></li><li><a href="buyers.html">Buyers</a></li><li><a href="sellers.html">Sellers</a></li></ul></div>
+    <div><h4>Resources</h4><ul><li><a href="resources.html">Military Resources</a></li><li><a href="resources.html#va-loans">VA Loan Guide</a></li><li><a href="resources.html#bah">BAH Info</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Gibbs &amp; Story Realty Group · eXp Realty, LLC. All Rights Reserved. Licensed in Virginia.</span>
+    <span class="equal-housing">⊕ Equal Housing Opportunity</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
